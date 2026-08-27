@@ -80,7 +80,7 @@
 			<top>24</top>
 			<width>$PARAM[DialogHeaderWidth]</width>
 			<height>60</height>
-			<texture>dialogheader.png</texture>
+			<texture>DialogHeader.png</texture>
 		</control>
 		<control type="label" id="$PARAM[DialogHeaderId]">
 			<description>header label</description>

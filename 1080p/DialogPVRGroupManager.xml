@@ -29,7 +29,7 @@
 				<top>24</top>
 				<width>1395</width>
 				<height>60</height>
-				<texture>dialogheader.png</texture>
+				<texture>DialogHeader.png</texture>
 			</control>
 			<control type="button">
 				<description>Close Window button</description>

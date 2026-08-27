@@ -29,7 +29,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -92,7 +92,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -161,7 +161,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -224,7 +224,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -293,7 +293,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -356,7 +356,7 @@
 						<height>32</height>
 						<aspectratio>keep</aspectratio>
 						<aligny>center</aligny>
-						<texture>Overlaywatched.png</texture>
+						<texture>OverlayWatched.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="image">
@@ -547,7 +547,7 @@
 				<top>24</top>
 				<width>1155</width>
 				<height>60</height>
-				<texture>dialogheader.png</texture>
+				<texture>DialogHeader.png</texture>
 			</control>
 			<control type="label" id="1">
 				<description>header label</description>
@@ -838,7 +838,7 @@
 				<top>24</top>
 				<width>1860</width>
 				<height>60</height>
-				<texture>dialogheader.png</texture>
+				<texture>DialogHeader.png</texture>
 			</control>
 			<control type="label">
 				<description>header label</description>
@@ -962,7 +962,7 @@
 				<top>24</top>
 				<width>1155</width>
 				<height>60</height>
-				<texture>dialogheader.png</texture>
+				<texture>DialogHeader.png</texture>
 			</control>
 			<control type="label" id="1">
 				<description>header label</description>

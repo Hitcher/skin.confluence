@@ -190,7 +190,7 @@
 				<top>15</top>
 				<width>1185</width>
 				<height>78</height>
-				<texture>dialogheader.png</texture>
+				<texture>DialogHeader.png</texture>
 			</control>
 			<control type="label" id="40">
 				<description>header label</description>
